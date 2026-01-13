@@ -20,7 +20,7 @@
 ##############################################################################
 {
     "name": "Account Internal Transfer Enhanced",
-    "version": "18.0.2.0.0",
+    "version": "19.0.2.0.0",
     "category": "Accounting",
     "sequence": 14,
     "summary": "Internal transfers with draft synchronization and paired payment management",

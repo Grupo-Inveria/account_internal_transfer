@@ -29,7 +29,7 @@
             <xpath expr="//group[@name='main_group']/group[@name='group1']/field[@name='payment_type']" position="before">
                 <label for="is_internal_transfer"/>
                 <div>
-                    <field name="is_internal_transfer" readonly="state != 'draft'" on_change="1"/>
+                    <field name="is_internal_transfer" readonly="state != 'draft'"/>
                     <span invisible="paired_internal_transfer_payment_id or not is_internal_transfer or state != 'draft'"
                           class="fst-italic">
                         A second payment will be created in the destination journal.

@@ -191,7 +191,7 @@ class AccountPayment(models.Model):
                     lambda l: l.account_id == payment.destination_account_id and l.reconciled
                 )
                 if transfer_lines:
-                    transfer_lines.remove_move_reconcile()
+                    transfer_lines._remove_move_reconcile()
 
             # Step 2: Return paired payment to draft (but keep it linked)
             if paired_payment.state == 'posted':
